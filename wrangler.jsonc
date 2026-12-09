@@ -1,0 +1,12 @@
+{
+  "name": "ccaprich-studio",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-09",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "ccaprich.com",
+      "custom_domain": true
+    }
+  ]
+}
